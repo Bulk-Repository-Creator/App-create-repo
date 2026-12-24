@@ -1,0 +1,11 @@
+{
+  "version": "1.2.4",
+  "notes": "Bulk Repository Creator v1.2.4 - Queue auto-cleanup & API cleanup",
+  "pub_date": "2026-12-24T01:18:42.919Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU3N4RmFwaVBwM2dlSnRRNjc3NU1HS1VJU09LTUJSbFp3UExQRnkzOSs3SjVSTU1hN3lGWU1NdXJvR3pOSnVWMkNqOHVZdTdKZ0F5ZmoxRW85ZnlpZEZIdURxUFlmNGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc1MTA1CWZpbGU6QnVsayBSZXBvc2l0b3J5IENyZWF0b3JfMS4yLjRfeDY0LXNldHVwLmV4ZQpMRk0zNWlqc1J1TldpMk92aWdSQnMvUzBmMExyc2VCN3NReEt5b1A3dXZ1SWFsdkZMeUZWYncvbmk1WUpzODlPT2lFaWV6R0RSSlRZL0NwUkl3OW9EZz09Cg==",
+      "url": "https://github.com/Bulk-Repository-Creator/App-create-repo/releases/download/v1.2.4/Bulk.Repository.Creator_1.2.4_x64-setup.exe"
+    }
+  }
+}
